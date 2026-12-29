@@ -1,60 +1,96 @@
-![Premitha Chennupati — Software Engineer | Full-stack development and AI-powered applications](assets/profile-banner.svg)
+![Premitha Chennupati — Software Engineer. Full-stack products and AI-powered workflows.](assets/profile-banner.svg?rev=ece4644)
 
-## Hi, I'm Premitha 👋
+I’m a software engineer with **2 years of experience**, building responsive product interfaces, backend services and AI-assisted workflows. I enjoy taking a problem from the first conversation to tested, maintainable software.
 
-I have **2 years of software engineering experience**, building responsive product interfaces, REST API integrations, backend services and AI-assisted workflows. I care about solving real problems, writing maintainable code and testing the features I ship.
+**[Portfolio ↗](https://updatedportfolio-flame.vercel.app/) · [LinkedIn ↗](https://www.linkedin.com/in/premitha/) · [All repositories ↗](https://github.com/premithach?tab=repositories)**
 
-**[Portfolio](https://updatedportfolio-flame.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/premitha/) · [GitHub](https://github.com/premithach) · [TestFlow demo](https://testflow-k0bn.onrender.com/)**
+<table width="100%">
+<tr>
+<td align="center" width="25%"><strong>39+</strong><br/><a href="https://github.com/premithach?tab=repositories">Public repos</a></td>
+<td align="center" width="25%"><strong>64</strong><br/><a href="https://github.com/premithach">Contributions</a></td>
+<td align="center" width="25%"><strong>66</strong><br/><a href="assets/project-activity.svg">Commits across 6 projects</a></td>
+<td align="center" width="25%"><strong>11</strong><br/><a href="https://github.com/premithach?tab=overview&amp;from=2026-12-01&amp;to=2026-12-29">PRs opened in Dec</a></td>
+</tr>
+</table>
 
-## Engineering in numbers
+<sub>Verified GitHub audit · 29 Dec 2026 · contributions over the prior year; commits are repository history, not product impact. PRs opened are not necessarily merged. Snapshot, not live counters.</sub>
 
-| [Public repos](https://github.com/premithach?tab=repositories) | [Contributions](https://github.com/premithach) (past year) | Featured projects | Portfolio commits | [PRs opened](https://github.com/premithach?tab=overview&from=2026-12-01&to=2026-12-29) (Dec 2026) |
-| :---: | :---: | :---: | :---: | :---: |
-| **39+** | **64** | **6** | **66** | **11** |
+## Selected work
 
-<sub>Original GitHub audit snapshot: 29 Dec 2026. Commit counts describe repository history; pull requests opened are not necessarily merged. These are snapshot values, not live counters.</sub>
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/premithach/ai-powered-test-automation-platform">TestFlow</a></strong> · 12 commits<br/>
+<p>AI-assisted QA: turn requirements into reviewed test cases and run Playwright tests.</p>
+<p><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Playwright</code></p>
+<a href="https://testflow-k0bn.onrender.com/">Live demo ↗</a> · <a href="https://github.com/premithach/ai-powered-test-automation-platform/blob/main/docs/requirements-audit.md">Implementation audit ↗</a>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/premithach/queueless">QueueLess</a></strong> · 37 commits<br/>
+<p>Real-time queue management for customers and businesses, including wait estimates.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>MySQL</code></p>
+<a href="https://queueless-seven-puce.vercel.app/">Live demo ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/premithach/collabdocs-assessment">CollabDocs</a></strong> · 2 commits<br/>
+<p>Document collaboration with role-based access, sharing and version-conflict handling.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+<a href="https://collabdocs-assessment-ohtp.onrender.com/">Live demo ↗</a>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/premithach/stillroom">Stillroom</a></strong> · 4 commits<br/>
+<p>Local meeting intelligence with audio transcription and timestamp-cited answers.</p>
+<p><code>JavaScript</code> <code>AI integration</code></p>
+<a href="https://github.com/premithach/stillroom">Documentation ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/premithach/applyflow">ApplyFlow</a></strong> · 5 commits<br/>
+<p>Track job applications, interviews, follow-ups and job-search insights.</p>
+<p><code>React</code> <code>Redux Toolkit</code> <code>Rails</code> <code>MySQL</code></p>
+<a href="https://github.com/premithach/applyflow">Repository ↗</a>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/premithach/pantry-at-home">PantryPal</a></strong> · 6 commits<br/>
+<p>Manage pantry items, expiry dates and recipe planning to reduce food waste.</p>
+<p><code>React</code> <code>Node.js</code> <code>Prisma</code></p>
+<a href="https://pantry-at-home.vercel.app/">Live demo ↗</a>
+</td>
+</tr>
+</table>
 
-![Featured repository history: QueueLess 37 commits; TestFlow 12; PantryPal 6; ApplyFlow 5; Stillroom 4; CollabDocs 2.](assets/project-activity.svg)
+<sub>Portfolio projects · repository documentation includes setup, implementation status and known limitations.</sub>
 
-## Featured projects
+## Engineering experience
 
-| Project | What I'm building | Stack | Evidence |
-| --- | --- | --- | --- |
-| **[TestFlow](https://github.com/premithach/ai-powered-test-automation-platform)** | AI-assisted QA workspace with requirement analysis, test-case generation, human review and Playwright execution. | React, FastAPI, Python, PostgreSQL, Playwright | 12 commits · [Demo](https://testflow-k0bn.onrender.com/) · [Implementation audit](https://github.com/premithach/ai-powered-test-automation-platform/blob/main/docs/requirements-audit.md) |
-| **[QueueLess](https://github.com/premithach/queueless)** | Queue-management platform for customers and businesses, with queue position and estimated waiting time. | React, TypeScript, Node.js, MySQL | 37 commits · [Demo](https://queueless-seven-puce.vercel.app/) |
-| **[CollabDocs](https://github.com/premithach/collabdocs-assessment)** | Document workspace with role-based access, sharing and version-conflict handling. | React, TypeScript, Express, Prisma, PostgreSQL | 2 commits · [Demo](https://collabdocs-assessment-ohtp.onrender.com/) |
-| **[Stillroom](https://github.com/premithach/stillroom)** | Local meeting intelligence with audio transcription and timestamp-cited answers. | JavaScript, AI integration | 4 commits · [Documentation](https://github.com/premithach/stillroom) |
-| **[ApplyFlow](https://github.com/premithach/applyflow)** | Job application tracker for applications, interviews, follow-ups and job-search insights. | React, Redux Toolkit, Ruby on Rails, MySQL | 5 commits |
-| **[PantryPal](https://github.com/premithach/pantry-at-home)** | Pantry management, expiry tracking and recipe planning. | React, Node.js, Prisma | 6 commits · [Demo](https://pantry-at-home.vercel.app) |
+**Peoplebox.ai · Software Engineer**
 
-These are portfolio projects. See their repository documentation for current implementation status, setup instructions and known limitations.
+- Owned end-to-end features across employee engagement surveys, goals and reporting dashboards.
+- Built reusable React components, integrated REST APIs and managed application state with Redux Toolkit.
+- Improved NOVA AI assistant workflows, including multi-conversation state and streaming-response experiences.
+- Delivered responsive, internationalized interfaces with automated testing and QA handovers.
 
-## Professional experience
+## Open source
 
-At **Peoplebox.ai**, my work included:
+**[Optics Framework · PR #1049 ↗](https://github.com/mozarkai/optics-framework/pull/1049)** — proposed an Android emulator/Appium job in GitHub Actions. The public PR discussion included **18 comments** at the audit date.
 
-- Owning end-to-end features for employee engagement surveys, goals and reporting dashboards.
-- Building reusable React components, integrating REST APIs and managing application state with Redux Toolkit.
-- Improving the usability and reliability of the NOVA AI assistant, including multi-conversation state and streaming-response experiences.
-- Supporting responsive interfaces, internationalization, QA handovers and automated testing.
+Additional PR activity: [Plane](https://github.com/makeplane/plane) · [ShopLedger](https://github.com/JayanGupta/ShopLedger) · [Contribution history ↗](https://github.com/premithach?tab=overview&from=2026-12-01&to=2026-12-29).
 
-## Open-source contributions
+## Technologies I work with
 
-- [mozarkai/optics-framework PR #1049](https://github.com/mozarkai/optics-framework/pull/1049) — proposed an Android emulator/Appium integration job in GitHub Actions; public discussion includes 18 comments (29 Dec 2026 snapshot).
-- Additional PR activity in [Plane](https://github.com/makeplane/plane) and [ShopLedger](https://github.com/JayanGupta/ShopLedger). [View contribution activity](https://github.com/premithach?tab=overview&from=2026-12-01&to=2026-12-29).
+**Interfaces** — React · JavaScript · TypeScript · Redux Toolkit · TanStack Query · HTML · CSS/SCSS
 
-## Technical toolkit
+**Services & data** — Node.js · Express · Python · FastAPI · Ruby on Rails · REST · SSE · PostgreSQL · MySQL · SQL · Prisma · SQLAlchemy
 
-| Area | Tools |
-| --- | --- |
-| **Frontend** | React · JavaScript · TypeScript · Redux Toolkit · TanStack Query · HTML · CSS/SCSS |
-| **Backend** | Node.js · Express · Python · FastAPI · Ruby on Rails · REST APIs · SSE |
-| **Data** | MySQL · PostgreSQL · SQL · Prisma · SQLAlchemy |
-| **Testing & delivery** | Vitest · Playwright · React Testing Library · pytest · Git · GitHub Actions · Vercel · Render |
-| **AI engineering** | LLM integration · Structured outputs · Context-aware generation · Human-in-the-loop workflows |
+**Quality & delivery** — Vitest · React Testing Library · Playwright · pytest · Git · GitHub Actions · Vercel · Render
 
-## Let's connect
+**AI engineering** — LLM integration · structured outputs · context-aware generation · human-in-the-loop workflows
 
-I'm interested in software engineering roles where I can build user-focused products, own features end to end and grow across full-stack and AI engineering.
+---
 
-**[Explore my portfolio](https://updatedportfolio-flame.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/premitha/) · [Browse my repositories](https://github.com/premithach?tab=repositories)**
+I’m open to software engineering opportunities where I can build user-focused products and own features end to end.
+
+**[Explore my portfolio ↗](https://updatedportfolio-flame.vercel.app/) · [Connect on LinkedIn ↗](https://www.linkedin.com/in/premitha/)**
