@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Premitha 👋</h1>
 <p align="center"><b>Software Engineer · Full-stack &amp; AI-powered products</b></p>
-<p align="center">I turn real-world problems into useful, reliable software.</p>
+<p align="center"><img src="assets/typing-intro.gif" width="580" alt="I turn real-world problems into useful software. Build. Test. Ship. Improve." /></p>
 <p align="center">
   <a href="https://updatedportfolio-flame.vercel.app/"><b>Portfolio</b></a> ·
   <a href="https://www.linkedin.com/in/premitha/"><b>LinkedIn</b></a> ·
