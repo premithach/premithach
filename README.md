@@ -1,22 +1,20 @@
-# Hi, I'm Premitha Chennupati 👋
+![Premitha Chennupati — Software Engineer | Full-stack development and AI-powered applications](assets/profile-banner.svg)
 
-**Software Engineer | Full-stack & AI-powered applications**
+## Hi, I'm Premitha 👋
 
 I have **2 years of software engineering experience**, building responsive product interfaces, REST API integrations, backend services and AI-assisted workflows. I care about solving real problems, writing maintainable code and testing the features I ship.
 
-[Portfolio](https://updatedportfolio-flame.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/premitha/) · [GitHub](https://github.com/premithach) · [TestFlow demo](https://testflow-k0bn.onrender.com/)
+**[Portfolio](https://updatedportfolio-flame.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/premitha/) · [GitHub](https://github.com/premithach) · [TestFlow demo](https://testflow-k0bn.onrender.com/)**
 
 ## Engineering in numbers
 
-| Public evidence | Metric |
-| --- | ---: |
-| [Public repositories](https://github.com/premithach?tab=repositories) | 39+ |
-| [GitHub contributions](https://github.com/premithach) (preceding year) | 64 |
-| Featured portfolio repositories | 6 |
-| Combined commit history across the 6 projects below | 66 |
-| [Pull requests opened in December 2026](https://github.com/premithach?tab=overview&from=2026-12-01&to=2026-12-29) | 11 |
+| [Public repos](https://github.com/premithach?tab=repositories) | [Contributions](https://github.com/premithach) (past year) | Featured projects | Portfolio commits | [PRs opened](https://github.com/premithach?tab=overview&from=2026-12-01&to=2026-12-29) (Dec 2026) |
+| :---: | :---: | :---: | :---: | :---: |
+| **39+** | **64** | **6** | **66** | **11** |
 
-<sub>GitHub snapshot: 29 Dec 2026. Commit counts describe repository history; pull requests opened are not necessarily merged.</sub>
+<sub>Original GitHub audit snapshot: 29 Dec 2026. Commit counts describe repository history; pull requests opened are not necessarily merged. These are snapshot values, not live counters.</sub>
+
+![Featured repository history: QueueLess 37 commits; TestFlow 12; PantryPal 6; ApplyFlow 5; Stillroom 4; CollabDocs 2.](assets/project-activity.svg)
 
 ## Featured projects
 
@@ -47,14 +45,16 @@ At **Peoplebox.ai**, my work included:
 
 ## Technical toolkit
 
-- **Frontend:** React, JavaScript, TypeScript, Redux Toolkit, TanStack Query, HTML, CSS/SCSS
-- **Backend:** Node.js, Express, Python, FastAPI, Ruby on Rails, REST APIs, SSE
-- **Data:** MySQL, PostgreSQL, SQL, Prisma, SQLAlchemy
-- **Testing & delivery:** Vitest, Playwright, React Testing Library, pytest, Git, GitHub Actions, Vercel, Render
-- **AI engineering:** LLM integration, structured outputs, context-aware generation and human-in-the-loop workflows
+| Area | Tools |
+| --- | --- |
+| **Frontend** | React · JavaScript · TypeScript · Redux Toolkit · TanStack Query · HTML · CSS/SCSS |
+| **Backend** | Node.js · Express · Python · FastAPI · Ruby on Rails · REST APIs · SSE |
+| **Data** | MySQL · PostgreSQL · SQL · Prisma · SQLAlchemy |
+| **Testing & delivery** | Vitest · Playwright · React Testing Library · pytest · Git · GitHub Actions · Vercel · Render |
+| **AI engineering** | LLM integration · Structured outputs · Context-aware generation · Human-in-the-loop workflows |
 
 ## Let's connect
 
 I'm interested in software engineering roles where I can build user-focused products, own features end to end and grow across full-stack and AI engineering.
 
-[Explore my portfolio](https://updatedportfolio-flame.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/premitha/) · [Browse my repositories](https://github.com/premithach?tab=repositories)
+**[Explore my portfolio](https://updatedportfolio-flame.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/premitha/) · [Browse my repositories](https://github.com/premithach?tab=repositories)**
